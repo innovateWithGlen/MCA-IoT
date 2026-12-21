@@ -1,6 +1,6 @@
 # Smart Aquaculture System for Micro Fish Tanks
 
-This project is a comprehensive, solar-powered IoT system designed to automate and monitor a small 5-8 liter aquarium. It uses an ESP32 microcontroller and the Blynk IoT platform to provide real-time data, remote control, and automated actions, making smart aquaculture accessible and affordable.
+This project is a comprehensive, solar-powered IoT system designed to automate and monitor a small 5-8 liter aquarium. It uses an ESP32 microcontroller and the Blynk IoT platform to provide real-time data, remote control, and automated actions, making smart aquaculture accessible and affordable. The ESP32 firmware is written in C++ and developed and uploaded using the Arduino IDE.
 
 
 
@@ -8,7 +8,7 @@ This project is a comprehensive, solar-powered IoT system designed to automate a
 - **Real-Time Monitoring:** Live tracking of water temperature, turbidity, and ambient ammonia levels.
 - **Automated Actuator Control:** Scheduled fish feeding via a servo and intelligent, time-based lighting controlled by a relay and synced with internet time.
 - **Remote Control & Visualization:** A custom dashboard on both web and mobile platforms using Blynk for viewing sensor data and manually controlling the lights and feeder.
-- **Alerts & Notifications:** Instant push notifications for critical events like low food, out-of-range sensor values, or low water levels.
+- **Alerts & Notifications:** Blynk push notifications are triggered when the IR sensor detects low fish food.
 - **Off-Grid Power System:** A self-sufficient power system using a solar panel, an 18650 Li-ion battery, and a boost converter for continuous operation.
 
 ## Hardware Requirements
